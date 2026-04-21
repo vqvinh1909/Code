@@ -1,0 +1,5 @@
+a=input("nhap so a: ")
+b=input("nhap so b: ")
+b=float(b)
+a=float(a)
+print("{0}+{1}={2}".format(a, b, a+b))

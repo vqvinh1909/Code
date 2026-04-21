@@ -1,0 +1,2 @@
+#open()
+f=open("vidu1.txt","x")
